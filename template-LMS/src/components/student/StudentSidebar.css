@@ -1,142 +1,174 @@
 
+/* STUDENT SIDEBAR */
+
 .student-sidebar {
-  width: 260px;
+  width: 250px;
   height: 100vh;
+  background: #ffffff;
+  border-right: 1px solid #e5eaf2;
+  display: flex;
+  flex-direction: column;
+  padding: 24px 16px;
   position: fixed;
   top: 0;
   left: 0;
-  background: #ffffff;
-  border-right: 1px solid #e2e8f0;
-  display: flex;
-  flex-direction: column;
-  z-index: 100;
+  z-index: 1000;
+  box-sizing: border-box;
+  font-family: 'Inter', 'Segoe UI', sans-serif;
 }
 
+/* LOGO */
+
 .student-sidebar-logo {
-  height: 75px;
   display: flex;
   align-items: center;
   gap: 12px;
-  padding: 0 22px;
-  border-bottom: 1px solid #e2e8f0;
+  padding: 8px 10px 30px;
+  border-bottom: 1px solid #edf0f5;
 }
 
 .student-logo-icon {
-  width: 40px;
-  height: 40px;
-  background: #2563eb;
-  color: white;
+  width: 43px;
+  height: 43px;
+  background: #0d5bd7;
+  color: #ffffff;
   border-radius: 10px;
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 22px;
-  font-weight: bold;
+  font-size: 23px;
+  font-weight: 700;
 }
 
 .student-sidebar-logo h2 {
-  font-size: 17px;
-  color: #172554;
+  font-size: 18px;
+  font-weight: 700;
+  color: #142d55;
   margin: 0;
 }
 
 .student-sidebar-logo span {
   font-size: 12px;
-  color: #64748b;
+  color: #8491a5;
+  display: block;
+  margin-top: 4px;
 }
+
+/* MENU */
 
 .student-sidebar-menu {
   flex: 1;
-  padding: 25px 15px;
-  overflow-y: auto;
+  margin-top: 28px;
 }
 
 .student-menu-label {
   font-size: 11px;
   font-weight: 700;
-  color: #94a3b8;
-  padding-left: 12px;
-  margin-bottom: 15px;
+  color: #9aa6b7;
   letter-spacing: 1px;
+  padding-left: 12px;
+  margin-bottom: 14px;
 }
 
 .student-nav-link {
   display: flex;
   align-items: center;
   gap: 13px;
-  padding: 12px;
-  margin-bottom: 6px;
+  height: 46px;
+  padding: 0 13px;
+  margin-bottom: 7px;
+  border-radius: 8px;
   text-decoration: none;
-  color: #64748b;
+  color: #53647d;
   font-size: 14px;
   font-weight: 500;
-  border-radius: 8px;
-  transition: 0.2s;
-}
-
-.student-nav-link:hover {
-  background: #eff6ff;
-  color: #2563eb;
-}
-
-.student-nav-link.active {
-  background: #eff6ff;
-  color: #2563eb;
-  font-weight: 600;
+  transition: all 0.2s ease;
 }
 
 .student-nav-icon {
-  font-size: 18px;
+  width: 22px;
+  font-size: 17px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
+.student-nav-link:hover {
+  background: #f0f5ff;
+  color: #075bd8;
+}
+
+.student-nav-link.active {
+  background: #eaf2ff;
+  color: #075bd8;
+  font-weight: 600;
+  border-left: 3px solid #075bd8;
+}
+
+.student-nav-link.active .student-nav-icon {
+  color: #075bd8;
+}
+
+/* BOTTOM SECTION */
+
 .student-sidebar-bottom {
-  padding: 18px;
-  border-top: 1px solid #e2e8f0;
-  background: #ffffff;
+  border-top: 1px solid #edf0f5;
+  padding-top: 18px;
 }
 
 .student-sidebar-user {
   display: flex;
   align-items: center;
-  gap: 10px;
-  margin-bottom: 15px;
+  gap: 11px;
+  padding: 10px 5px;
+  margin-bottom: 12px;
 }
 
 .student-user-avatar {
-  width: 38px;
-  height: 38px;
+  width: 40px;
+  height: 40px;
   border-radius: 50%;
-  background: #dbeafe;
-  color: #1d4ed8;
+  background: #eaf2ff;
+  color: #075bd8;
   display: flex;
   align-items: center;
   justify-content: center;
+  font-size: 14px;
   font-weight: 700;
 }
 
 .student-sidebar-user h4 {
-  margin: 0;
   font-size: 13px;
-  color: #334155;
+  color: #142d55;
+  margin: 0;
 }
 
 .student-sidebar-user span {
   font-size: 11px;
-  color: #94a3b8;
+  color: #8995a6;
+  display: block;
+  margin-top: 4px;
 }
+
+/* LOGOUT */
 
 .student-logout-btn {
   width: 100%;
-  padding: 10px;
-  background: #fff1f2;
-  color: #e11d48;
-  border: none;
+  height: 42px;
+  background: #ffffff;
+  border: 1px solid #e5eaf2;
   border-radius: 8px;
+  color: #64748b;
+  font-size: 14px;
+  font-weight: 500;
   cursor: pointer;
-  font-size: 13px;
-  font-weight: 600;
+  text-align: left;
+  padding: 0 13px;
+  transition: 0.2s ease;
 }
 
 .student-logout-btn:hover {
-  background: #ffe4e6;
+  background: #fff1f1;
+  color: #dc3545;
+  border-color: #ffd5d5;
 }
