@@ -1,41 +1,54 @@
+/* Mobile menu button */
 
-.teacher-layout {
-  min-height: 100vh;
-  background: #f8fafc;
+.teacher-menu-btn {
+  display: none;
+  background: transparent;
+  border: none;
+  font-size: 25px;
+  cursor: pointer;
+  color: #172554;
+  padding: 5px;
 }
 
-.teacher-main {
-  margin-left: 260px;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
+/* Mobile overlay */
+
+.teacher-overlay {
+  display: none;
 }
 
-.teacher-content {
-  padding: 30px;
-  flex: 1;
-}
-
-/* Responsive layout */
 @media (max-width: 768px) {
+
   .teacher-sidebar {
-    width: 220px;
     transform: translateX(-100%);
     transition: transform 0.3s ease;
+    z-index: 1001;
+  }
+
+  .teacher-layout.sidebar-open .teacher-sidebar {
+    transform: translateX(0);
+  }
+
+  .teacher-overlay {
+    display: block;
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.45);
+    z-index: 1000;
+  }
+
+  .teacher-menu-btn {
+    display: block;
   }
 
   .teacher-main {
     margin-left: 0;
+    width: 100%;
   }
 
   .teacher-content {
-    padding: 18px;
+    width: 100%;
+    padding: 20px;
   }
-}
 
-@media (max-width: 480px) {
-  .teacher-content {
-    padding: 14px;
-  }
 }
 

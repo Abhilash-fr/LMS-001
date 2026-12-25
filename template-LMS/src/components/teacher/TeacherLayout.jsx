@@ -1,27 +1,46 @@
+import { useState, useEffect } from 'react'
+import { useLocation } from 'react-router-dom'
 
 import TeacherSidebar from './TeacherSidebar'
 import TeacherTopbar from './TeacherTopbar'
 import './TeacherLayout.css'
 
 function TeacherLayout({ children }) {
+
+  const [sidebarOpen, setSidebarOpen] = useState(false)
+  const location = useLocation()
+
+  // Close sidebar after navigating to another page
+  useEffect(() => {
+    setSidebarOpen(false)
+  }, [location.pathname])
+
   return (
-    <div className="teacher-layout">
+    <div className={`teacher-layout ${sidebarOpen ? 'sidebar-open' : ''}`}>
 
       <TeacherSidebar />
 
-      <main className="teacher-main">
+      {sidebarOpen && (
+        <div
+          className="teacher-overlay"
+          onClick={() => setSidebarOpen(false)}
+        />
+      )}
 
-        <TeacherTopbar />
+      <div className="teacher-main">
 
-        <div className="teacher-content">
+        <TeacherTopbar
+          onMenuClick={() => setSidebarOpen(!sidebarOpen)}
+        />
+
+        <main className="teacher-content">
           {children}
-        </div>
+        </main>
 
-      </main>
+      </div>
 
     </div>
   )
 }
 
 export default TeacherLayout
-

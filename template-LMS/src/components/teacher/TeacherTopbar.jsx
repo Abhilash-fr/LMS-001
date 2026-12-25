@@ -2,7 +2,7 @@
 import { useLocation } from 'react-router-dom'
 import './TeacherTopbar.css'
 
-function TeacherTopbar() {
+function TeacherTopbar({ onMenuClick }) {
   const location = useLocation()
 
   const pageTitles = {
@@ -23,6 +23,13 @@ function TeacherTopbar() {
     <header className="teacher-topbar">
 
       <div className="topbar-left">
+        <button
+          className="teacher-menu-btn"
+          onClick={onMenuClick}
+          aria-label="Toggle navigation menu"
+        >
+          ☰
+        </button>
         <h2>{pageTitle}</h2>
         <p>Welcome back! Manage your tuition activities.</p>
       </div>
