@@ -16,6 +16,7 @@ function Hero() {
           your tuition activities in one platform.
         </p>
 
+        
         <div className="hero-buttons">
           <button className="get-started-btn">
             Get Started

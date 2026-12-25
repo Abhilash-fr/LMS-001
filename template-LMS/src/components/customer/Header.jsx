@@ -1,5 +1,7 @@
 import { Link } from 'react-router-dom'
 
+
+
 function Header() {
   return (
     <header className="header">
@@ -8,17 +10,17 @@ function Header() {
       </div>
 
       <nav className="navigation">
-        <a href="#home">Home</a>
-        <a href="#features">Features</a>
-        <a href="#about">About</a>
-        <a href="#contact">Contact</a>
+        <Link to="/">Home</Link>
+        <Link to="/features">Features</Link>
+        <Link to="/about">About</Link>
+        <Link to="/contact">Contact</Link>
       </nav>
 
       <div className="header-buttons">
-        <Link to="/login" className="login-btn">
+        <Link to="/Login" className="login-btn">
           Login
         </Link>
-        <Link to="/signup" className="signup-btn">
+        <Link to="/Signup" className="signup-btn">
           Sign Up
         </Link>
       </div>

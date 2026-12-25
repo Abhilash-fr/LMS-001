@@ -1,0 +1,30 @@
+
+.teacher-layout {
+  display: flex;
+  min-height: 100vh;
+  background: #f5f7fb;
+}
+
+.teacher-main {
+  flex: 1;
+  min-width: 0;
+}
+
+.teacher-content {
+  padding: 30px;
+}
+
+@media (max-width: 750px) {
+  .teacher-layout {
+    flex-direction: column;
+  }
+
+  .teacher-sidebar {
+    width: 100%;
+    min-height: auto;
+  }
+
+  .teacher-content {
+    padding: 18px;
+  }
+}
