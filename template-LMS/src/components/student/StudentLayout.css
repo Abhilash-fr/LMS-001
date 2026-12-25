@@ -1,28 +1,49 @@
-
-.student-layout {
-  min-height: 100vh;
-  background: #f8fafc;
+.student-menu-btn {
+  display: none;
+  background: transparent;
+  border: none;
+  font-size: 25px;
+  cursor: pointer;
+  color: #172554;
+  padding: 5px;
 }
 
-.student-main {
-  margin-left: 260px;
-  min-height: 100vh;
-}
-
-.student-content {
-  padding: 30px;
+.student-overlay {
+  display: none;
 }
 
 @media (max-width: 768px) {
-  .student-main {
-    margin-left: 0;
-  }
-
-  .student-content {
-    padding: 18px;
-  }
 
   .student-sidebar {
     transform: translateX(-100%);
+    transition: transform 0.3s ease;
+    z-index: 1001;
   }
+
+  .student-layout.sidebar-open .student-sidebar {
+    transform: translateX(0);
+  }
+
+  .student-overlay {
+    display: block;
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.45);
+    z-index: 1000;
+  }
+
+  .student-menu-btn {
+    display: block;
+  }
+
+  .student-main {
+    margin-left: 0;
+    width: 100%;
+  }
+
+  .student-content {
+    width: 100%;
+    padding: 20px;
+  }
+
 }
