@@ -3,6 +3,7 @@ import { Routes, Route } from 'react-router-dom';
 import Home from './pages/customer/Home.jsx';
 import Login from './pages/customer/Login.jsx';
 import Signup from './pages/customer/Signup.jsx';
+
 import TeacherDashboard from './pages/teacher/TeacherDashboard'
 import MyClasses from './pages/teacher/MyClasses'
 import Students from './pages/teacher/Students'
@@ -12,6 +13,11 @@ import Payments from './pages/teacher/Payments'
 import Reports from './pages/teacher/Reports.jsx';
 import TeacherProfile from './pages/teacher/TeacherProfile.jsx';
 
+import StudentLayout from './components/student/StudentLayout'
+import StudentDashboard from './pages/student/StudentDashboard'
+import MyClassesStudent from './pages/student/MyClasses.jsx'
+import StudentTimetable from './pages/student/StudentTimetable.jsx'
+
 import './App.css';
 
 function App() {
@@ -19,9 +25,7 @@ function App() {
     <Routes>
 
       <Route path="/" element={<Home />} />
-
       <Route path="/login" element={<Login />} />
-
       <Route path="/signup" element={<Signup />} />
 
       <Route path="/teacher/dashboard" element={<TeacherDashboard />} />
@@ -32,7 +36,27 @@ function App() {
       <Route path="/teacher/payments" element={<Payments />} /> 
       <Route path="/teacher/reports" element={<Reports />} />
       <Route path="/teacher/profile" element={<TeacherProfile />} />
+
+      <Route path="/student/dashboard" element={
+      <StudentLayout>
+        <StudentDashboard /> 
+      </StudentLayout>
+      } />
+
+      <Route path="/student/classes" element={
+      <StudentLayout>
+        <MyClassesStudent /> 
+      </StudentLayout>
+      } />
+
+      <Route path="/student/timetable" element={
+      <StudentLayout>
+        <StudentTimetable /> 
+      </StudentLayout>
+      } />
+
       
+
     </Routes>
   )
 }

@@ -1,0 +1,251 @@
+
+.student-timetable-page {
+  width: 100%;
+}
+
+.student-timetable-header {
+  margin-bottom: 25px;
+}
+
+.student-timetable-header h1 {
+  color: #172554;
+  font-size: 25px;
+  margin: 0 0 7px;
+}
+
+.student-timetable-header p {
+  color: #64748b;
+  font-size: 14px;
+  margin: 0;
+}
+
+/* Statistics */
+
+.student-timetable-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.student-timetable-stat {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 20px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+}
+
+.student-timetable-stat > span {
+  width: 45px;
+  height: 45px;
+  background: #eff6ff;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 21px;
+}
+
+.student-timetable-stat p {
+  color: #64748b;
+  font-size: 12px;
+  margin: 0 0 6px;
+}
+
+.student-timetable-stat h2 {
+  color: #172554;
+  font-size: 22px;
+  margin: 0;
+}
+
+/* Filter */
+
+.student-timetable-filter {
+  background: #ffffff;
+  padding: 22px;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  margin-bottom: 22px;
+}
+
+.student-timetable-filter h2 {
+  font-size: 17px;
+  color: #172554;
+  margin: 0 0 18px;
+}
+
+.student-day-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.student-day-buttons button {
+  padding: 9px 15px;
+  border: 1px solid #e2e8f0;
+  background: #ffffff;
+  color: #64748b;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 12px;
+  transition: 0.2s;
+}
+
+.student-day-buttons button:hover,
+.student-day-buttons button.active {
+  background: #2563eb;
+  color: #ffffff;
+  border-color: #2563eb;
+}
+
+/* Lessons */
+
+.student-timetable-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.student-timetable-lesson {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 20px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  transition: 0.2s;
+}
+
+.student-timetable-lesson:hover {
+  box-shadow: 0 5px 15px rgba(15, 23, 42, 0.05);
+}
+
+.student-timetable-subject-icon {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  font-size: 21px;
+  flex-shrink: 0;
+}
+
+.student-timetable-subject-icon.blue {
+  background: #dbeafe;
+}
+
+.student-timetable-subject-icon.purple {
+  background: #f3e8ff;
+}
+
+.student-timetable-subject-icon.green {
+  background: #dcfce7;
+}
+
+.student-timetable-subject-icon.orange {
+  background: #ffedd5;
+}
+
+.student-timetable-subject-icon.pink {
+  background: #fce7f3;
+}
+
+.student-timetable-lesson-info {
+  flex: 1;
+}
+
+.student-timetable-lesson-info h3 {
+  color: #172554;
+  font-size: 15px;
+  margin: 0 0 6px;
+}
+
+.student-timetable-lesson-info p {
+  color: #64748b;
+  font-size: 12px;
+  margin: 0 0 5px;
+}
+
+.student-timetable-lesson-info span {
+  color: #94a3b8;
+  font-size: 11px;
+}
+
+.student-timetable-lesson-day {
+  padding: 7px 12px;
+  background: #eff6ff;
+  color: #2563eb;
+  font-size: 12px;
+  font-weight: 600;
+  border-radius: 7px;
+}
+
+.student-timetable-lesson-time {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  min-width: 105px;
+}
+
+.student-timetable-lesson-time strong {
+  color: #334155;
+  font-size: 13px;
+}
+
+.student-timetable-lesson-time span {
+  color: #94a3b8;
+  font-size: 11px;
+  margin-top: 4px;
+}
+
+.student-timetable-empty {
+  text-align: center;
+  padding: 45px 20px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+}
+
+.student-timetable-empty h3 {
+  color: #334155;
+}
+
+.student-timetable-empty p {
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+  .student-timetable-lesson {
+    flex-wrap: wrap;
+  }
+
+  .student-timetable-lesson-time {
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 650px) {
+  .student-timetable-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .student-timetable-lesson {
+    gap: 12px;
+  }
+
+  .student-timetable-lesson-info {
+    min-width: 150px;
+  }
+
+  .student-timetable-lesson-day {
+    margin-left: 60px;
+  }
+}
