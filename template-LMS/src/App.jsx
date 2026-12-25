@@ -16,10 +16,12 @@ import TeacherProfile from './pages/teacher/TeacherProfile.jsx';
 import StudentLayout from './components/student/StudentLayout'
 import StudentDashboard from './pages/student/StudentDashboard'
 import MyClassesStudent from './pages/student/MyClasses.jsx'
-import StudentTimetable from './pages/student/MyTimetable.jsx'
+import StudentTimetable from './pages/student/Timetable.jsx'
 import StudentAttendance from './pages/student/Attendance.jsx'
 import StudentPayments from './pages/student/Payments.jsx'
 import LearningMaterials from './pages/student/LearningMaterials.jsx'
+import Results from './pages/student/Results.jsx';
+import StudentProfile from './pages/student/StudentProfile.jsx';
 
 import './App.css';
 
@@ -76,7 +78,17 @@ function App() {
       </StudentLayout>
       } />
 
+      <Route path="/student/results" element={
+      <StudentLayout>
+        <Results /> 
+      </StudentLayout>
+      } />
 
+      <Route path="/student/profile" element={
+      <StudentLayout>
+        <StudentProfile /> 
+      </StudentLayout>
+      } />
 
     </Routes>
   )
