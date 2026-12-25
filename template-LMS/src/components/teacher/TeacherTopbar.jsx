@@ -21,8 +21,9 @@ function TeacherTopbar({ onMenuClick }) {
 
   return (
     <header className="teacher-topbar">
-
+      
       <div className="topbar-left">
+        
         <h2>{pageTitle}</h2>
         <p>Welcome back! Manage your tuition activities.</p>
       </div>

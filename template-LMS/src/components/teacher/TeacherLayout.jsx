@@ -10,13 +10,12 @@ function TeacherLayout({ children }) {
   const [sidebarOpen, setSidebarOpen] = useState(false)
   const location = useLocation()
 
-  // Close sidebar after navigating to another page
   useEffect(() => {
     setSidebarOpen(false)
   }, [location.pathname])
 
   return (
-    <div className={`teacher-layout ${sidebarOpen ? 'sidebar-open' : ''}`}>
+    <div className="teacher-layout">
 
       <TeacherSidebar />
 
