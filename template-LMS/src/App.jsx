@@ -9,6 +9,7 @@ import Students from './pages/teacher/Students'
 import Attendance from './pages/teacher/Attendance'
 import Timetable from './pages/teacher/Timetable'
 import Payments from './pages/teacher/Payments'
+import Reports from './pages/teacher/Reports.jsx';
 
 import './App.css';
 
@@ -28,6 +29,7 @@ function App() {
       <Route path="/teacher/attendance" element={<Attendance />} />
       <Route path="/teacher/timetable" element={<Timetable />} /> 
       <Route path="/teacher/payments" element={<Payments />} /> 
+      <Route path="/teacher/reports" element={<Reports />} />
     </Routes>
   )
 }
