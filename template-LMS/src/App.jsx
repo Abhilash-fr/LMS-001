@@ -4,6 +4,9 @@ import Home from './pages/customer/Home.jsx';
 import Login from './pages/customer/Login.jsx';
 import Signup from './pages/customer/Signup.jsx';
 import TeacherDashboard from './pages/teacher/TeacherDashboard'
+import MyClasses from './pages/teacher/MyClasses'
+import Students from './pages/teacher/Students'
+import Attendance from './pages/teacher/Attendance'
 
 import './App.css';
 
@@ -17,11 +20,10 @@ function App() {
 
       <Route path="/signup" element={<Signup />} />
 
-      <Route
-        path="/teacher/dashboard"
-        element={<TeacherDashboard />}
-      />
-
+      <Route path="/teacher/dashboard" element={<TeacherDashboard />} />
+      <Route path="/teacher/classes" element={<MyClasses />} />
+      <Route path="/teacher/students" element={<Students />} />
+      <Route path="/teacher/attendance" element={<Attendance />} />
     </Routes>
   )
 }
