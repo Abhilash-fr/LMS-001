@@ -20,6 +20,7 @@ function TeacherSidebar() {
       <div className="sidebar-logo">
         <h2>Smart Tuition</h2>
         <p>Teacher Portal</p>
+        
       </div>
 
       <div className="sidebar-menu">

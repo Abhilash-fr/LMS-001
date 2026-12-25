@@ -23,13 +23,6 @@ function StudentTopbar({ onMenuClick }) {
     <header className="student-topbar">
 
       <div className="student-topbar-left">
-        <button
-          className="student-menu-btn"
-          onClick={onMenuClick}
-          aria-label="Toggle navigation menu"
-        >
-          ☰S
-        </button>
         <h2>{currentTitle}</h2>
         <p>Welcome back! Here's your learning overview.</p>
       </div>

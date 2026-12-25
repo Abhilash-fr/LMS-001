@@ -1,16 +1,34 @@
-/* Mobile menu button */
+/* Desktop layout */
+
+.teacher-sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 260px;
+  height: 100vh;
+  z-index: 1001;
+  transform: translateX(0);
+  transition: transform 0.3s ease;
+  background: #ffffff;
+}
+
+.teacher-main {
+  margin-left: 260px;
+  width: calc(100% - 260px);
+  min-height: 100vh;
+}
+
+/* Hide menu button on desktop */
 
 .teacher-menu-btn {
   display: none;
-  background: transparent;
   border: none;
-  font-size: 25px;
+  background: transparent;
   cursor: pointer;
   color: #172554;
-  padding: 5px;
 }
 
-/* Mobile overlay */
+/* Mobile layout */
 
 .teacher-overlay {
   display: none;
@@ -20,12 +38,21 @@
 
   .teacher-sidebar {
     transform: translateX(-100%);
-    transition: transform 0.3s ease;
-    z-index: 1001;
   }
 
   .teacher-layout.sidebar-open .teacher-sidebar {
     transform: translateX(0);
+  }
+
+  .teacher-main {
+    margin-left: 0;
+    width: 100%;
+  }
+
+  .teacher-menu-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
   }
 
   .teacher-overlay {
@@ -36,19 +63,8 @@
     z-index: 1000;
   }
 
-  .teacher-menu-btn {
-    display: block;
-  }
-
-  .teacher-main {
-    margin-left: 0;
-    width: 100%;
-  }
-
   .teacher-content {
-    width: 100%;
     padding: 20px;
   }
 
 }
-
