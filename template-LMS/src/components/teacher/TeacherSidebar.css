@@ -1,94 +1,97 @@
 
 .teacher-sidebar {
   width: 260px;
-  min-height: 100vh;
+  height: 100vh;
   background: #ffffff;
-  border-right: 1px solid #e8edf5;
-  padding: 25px 18px;
+  border-right: 1px solid #e2e8f0;
   display: flex;
   flex-direction: column;
-  box-sizing: border-box;
+  padding: 24px 16px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 100;
+  overflow-y: auto;
 }
 
-.teacher-logo {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  padding: 5px 8px 35px;
+.sidebar-logo {
+  padding: 5px 12px 28px;
+  border-bottom: 1px solid #e2e8f0;
 }
 
-.logo-icon {
-  width: 42px;
-  height: 42px;
-  background: #2563eb;
-  color: white;
-  border-radius: 12px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 23px;
-  font-weight: bold;
-}
-
-.teacher-logo h2 {
-  font-size: 17px;
-  color: #172b4d;
-  margin: 0;
-}
-
-.teacher-logo span {
-  font-size: 12px;
-  color: #8492a6;
-}
-
-.menu-heading {
-  font-size: 11px;
+.sidebar-logo h2 {
+  font-size: 21px;
+  color: #2563eb;
   font-weight: 700;
-  color: #9aa7b8;
-  letter-spacing: 1px;
-  padding-left: 12px;
-  margin-bottom: 15px;
+}
+
+.sidebar-logo p {
+  font-size: 12px;
+  color: #94a3b8;
+  margin-top: 5px;
 }
 
 .sidebar-menu {
-  display: flex;
-  flex-direction: column;
-  gap: 7px;
+  margin-top: 25px;
+}
+
+.sidebar-label {
+  font-size: 11px;
+  font-weight: 700;
+  color: #94a3b8;
+  letter-spacing: 1px;
+  padding: 0 12px;
+  margin-bottom: 12px;
 }
 
 .sidebar-link {
   display: flex;
   align-items: center;
   gap: 13px;
-  padding: 12px 14px;
-  border-radius: 9px;
-  color: #64748b;
+  padding: 12px;
+  margin-bottom: 5px;
   text-decoration: none;
+  color: #64748b;
   font-size: 14px;
   font-weight: 500;
-  transition: 0.2s ease;
+  border-radius: 8px;
+  transition: all 0.2s ease;
 }
 
 .sidebar-link:hover {
-  background: #f1f5ff;
+  background: #eff6ff;
   color: #2563eb;
 }
 
 .sidebar-link.active {
-  background: #eaf1ff;
-  color: #2563eb;
+  background: #dbeafe;
+  color: #1d4ed8;
   font-weight: 600;
 }
 
-.menu-icon {
+.sidebar-link span:first-child {
   font-size: 18px;
+  width: 23px;
+  text-align: center;
 }
 
 .sidebar-bottom {
   margin-top: auto;
-  border-top: 1px solid #edf0f5;
-  padding-top: 18px;
-  display: flex;
-  flex-direction: column;
-  gap: 7px;
+  padding-top: 20px;
+  border-top: 1px solid #e2e8f0;
+}
+
+.logout-link:hover {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+/* Scrollbar */
+.teacher-sidebar::-webkit-scrollbar {
+  width: 5px;
+}
+
+.teacher-sidebar::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 10px;
 }

@@ -1,7 +1,9 @@
+
 import { NavLink } from 'react-router-dom'
 import './TeacherSidebar.css'
 
 function TeacherSidebar() {
+
   const menuItems = [
     { name: 'Dashboard', path: '/teacher/dashboard', icon: '📊' },
     { name: 'My Classes', path: '/teacher/classes', icon: '📚' },
@@ -9,24 +11,21 @@ function TeacherSidebar() {
     { name: 'Attendance', path: '/teacher/attendance', icon: '📋' },
     { name: 'Timetable', path: '/teacher/timetable', icon: '📅' },
     { name: 'Payments', path: '/teacher/payments', icon: '💳' },
-    { name: 'Reports', path: '/teacher/reports', icon: '📈' },
+    { name: 'Reports', path: '/teacher/reports', icon: '📈' }
   ]
 
   return (
     <aside className="teacher-sidebar">
 
-      <div className="teacher-logo">
-        <div className="logo-icon">S</div>
-        <div>
-          <h2>Smart Tuition</h2>
-          <span>Teacher Portal</span>
-        </div>
+      <div className="sidebar-logo">
+        <h2>Smart Tuition</h2>
+        <p>Teacher Portal</p>
       </div>
 
       <div className="sidebar-menu">
-        <p className="menu-heading">MAIN MENU</p>
+        <p className="sidebar-label">MAIN MENU</p>
 
-        {menuItems.map((item) => (
+        {menuItems.map(item => (
           <NavLink
             key={item.path}
             to={item.path}
@@ -34,22 +33,26 @@ function TeacherSidebar() {
               isActive ? 'sidebar-link active' : 'sidebar-link'
             }
           >
-            <span className="menu-icon">{item.icon}</span>
+            <span>{item.icon}</span>
             <span>{item.name}</span>
           </NavLink>
         ))}
       </div>
 
       <div className="sidebar-bottom">
+
+        <p className="sidebar-label">ACCOUNT</p>
+
         <NavLink to="/teacher/profile" className="sidebar-link">
-          <span className="menu-icon">👤</span>
+          <span>👤</span>
           <span>My Profile</span>
         </NavLink>
 
-        <NavLink to="/login" className="sidebar-link">
-          <span className="menu-icon">↪️</span>
+        <NavLink to="/login" className="sidebar-link logout-link">
+          <span>🚪</span>
           <span>Logout</span>
         </NavLink>
+
       </div>
 
     </aside>
