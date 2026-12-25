@@ -16,7 +16,7 @@ import TeacherProfile from './pages/teacher/TeacherProfile.jsx';
 import StudentLayout from './components/student/StudentLayout'
 import StudentDashboard from './pages/student/StudentDashboard'
 import MyClassesStudent from './pages/student/MyClasses.jsx'
-import StudentTimetable from './pages/student/StudentTimetable.jsx'
+import StudentTimetable from './pages/student/MyTimetable.jsx'
 
 import './App.css';
 
@@ -55,7 +55,7 @@ function App() {
       </StudentLayout>
       } />
 
-      
+
 
     </Routes>
   )
