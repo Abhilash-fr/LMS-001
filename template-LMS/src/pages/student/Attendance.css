@@ -1,0 +1,272 @@
+
+.student-attendance-page {
+  width: 100%;
+}
+
+.student-attendance-header {
+  margin-bottom: 25px;
+}
+
+.student-attendance-header h1 {
+  color: #172554;
+  font-size: 25px;
+  margin: 0 0 7px;
+}
+
+.student-attendance-header p {
+  color: #64748b;
+  font-size: 14px;
+  margin: 0;
+}
+
+/* Summary Cards */
+
+.student-attendance-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+.student-attendance-stat {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: #ffffff;
+  padding: 20px;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+}
+
+.student-attendance-stat-icon {
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  font-size: 20px;
+  flex-shrink: 0;
+}
+
+.student-attendance-stat-icon.blue {
+  background: #dbeafe;
+}
+
+.student-attendance-stat-icon.green {
+  background: #dcfce7;
+}
+
+.student-attendance-stat-icon.red {
+  background: #fee2e2;
+}
+
+.student-attendance-stat-icon.purple {
+  background: #f3e8ff;
+}
+
+.student-attendance-stat p {
+  color: #64748b;
+  font-size: 12px;
+  margin: 0 0 6px;
+}
+
+.student-attendance-stat h2 {
+  color: #172554;
+  font-size: 22px;
+  margin: 0;
+}
+
+/* Attendance Overview */
+
+.student-attendance-overview {
+  background: #ffffff;
+  padding: 25px;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  margin-bottom: 25px;
+}
+
+.student-attendance-overview h2,
+.student-attendance-history h2 {
+  color: #172554;
+  font-size: 17px;
+  margin: 0 0 6px;
+}
+
+.student-attendance-overview > div > p,
+.student-attendance-history-header p {
+  color: #94a3b8;
+  font-size: 12px;
+  margin: 0;
+}
+
+.student-attendance-progress {
+  margin-top: 25px;
+}
+
+.student-progress-info {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.student-progress-info span {
+  color: #64748b;
+  font-size: 13px;
+}
+
+.student-progress-info strong {
+  color: #2563eb;
+  font-size: 14px;
+}
+
+.student-progress-track {
+  width: 100%;
+  height: 11px;
+  background: #e2e8f0;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.student-progress-fill {
+  height: 100%;
+  background: #2563eb;
+  border-radius: 20px;
+  transition: width 0.4s;
+}
+
+.student-attendance-progress > p {
+  color: #94a3b8;
+  font-size: 11px;
+  margin-top: 10px;
+}
+
+/* Attendance History */
+
+.student-attendance-history {
+  background: #ffffff;
+  padding: 23px;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+}
+
+.student-attendance-history-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.student-attendance-filters {
+  display: flex;
+  gap: 10px;
+}
+
+.student-attendance-filters select {
+  padding: 10px;
+  border: 1px solid #e2e8f0;
+  border-radius: 7px;
+  outline: none;
+  background: #ffffff;
+  color: #475569;
+  font-size: 12px;
+}
+
+.student-attendance-filters select:focus {
+  border-color: #2563eb;
+}
+
+/* Table */
+
+.student-attendance-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.student-attendance-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 600px;
+}
+
+.student-attendance-table th {
+  text-align: left;
+  padding: 14px;
+  background: #f8fafc;
+  color: #64748b;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.student-attendance-table td {
+  padding: 16px 14px;
+  border-bottom: 1px solid #f1f5f9;
+  color: #475569;
+  font-size: 12px;
+}
+
+.student-attendance-badge {
+  padding: 6px 11px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.student-attendance-badge.present {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.student-attendance-badge.absent {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.student-attendance-empty {
+  text-align: center;
+  padding: 30px !important;
+  color: #94a3b8 !important;
+}
+
+.student-attendance-table-footer {
+  padding-top: 17px;
+  color: #94a3b8;
+  font-size: 11px;
+}
+
+/* Responsive */
+
+@media (max-width: 1050px) {
+  .student-attendance-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 700px) {
+  .student-attendance-history-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .student-attendance-filters {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .student-attendance-filters select {
+    width: 100%;
+  }
+}
+
+@media (max-width: 500px) {
+  .student-attendance-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .student-attendance-history,
+  .student-attendance-overview {
+    padding: 16px;
+  }
+}

@@ -17,6 +17,8 @@ import StudentLayout from './components/student/StudentLayout'
 import StudentDashboard from './pages/student/StudentDashboard'
 import MyClassesStudent from './pages/student/MyClasses.jsx'
 import StudentTimetable from './pages/student/MyTimetable.jsx'
+import StudentAttendance from './pages/student/Attendance.jsx'
+import StudentPayments from './pages/student/Payments.jsx'
 
 import './App.css';
 
@@ -55,7 +57,19 @@ function App() {
       </StudentLayout>
       } />
 
+      <Route path="/student/attendance" element={
+      <StudentLayout>
+        <StudentAttendance /> 
+      </StudentLayout>
+      } />
 
+      <Route path="/student/payments" element={
+      <StudentLayout>
+        <StudentPayments /> 
+      </StudentLayout>
+      } />
+
+      
 
     </Routes>
   )
