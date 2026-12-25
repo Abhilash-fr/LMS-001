@@ -1,0 +1,28 @@
+
+.student-layout {
+  min-height: 100vh;
+  background: #f8fafc;
+}
+
+.student-main {
+  margin-left: 260px;
+  min-height: 100vh;
+}
+
+.student-content {
+  padding: 30px;
+}
+
+@media (max-width: 768px) {
+  .student-main {
+    margin-left: 0;
+  }
+
+  .student-content {
+    padding: 18px;
+  }
+
+  .student-sidebar {
+    transform: translateX(-100%);
+  }
+}
