@@ -19,6 +19,7 @@ import MyClassesStudent from './pages/student/MyClasses.jsx'
 import StudentTimetable from './pages/student/MyTimetable.jsx'
 import StudentAttendance from './pages/student/Attendance.jsx'
 import StudentPayments from './pages/student/Payments.jsx'
+import LearningMaterials from './pages/student/LearningMaterials.jsx'
 
 import './App.css';
 
@@ -69,7 +70,13 @@ function App() {
       </StudentLayout>
       } />
 
-      
+      <Route path="/student/materials" element={
+      <StudentLayout>
+        <LearningMaterials /> 
+      </StudentLayout>
+      } />
+
+
 
     </Routes>
   )
