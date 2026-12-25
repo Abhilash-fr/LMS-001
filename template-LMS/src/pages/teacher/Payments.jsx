@@ -1,5 +1,6 @@
 
 import { useState } from 'react'
+import TeacherLayout from '../../components/teacher/TeacherLayout'
 import './Payments.css'
 
 function Payments() {
@@ -153,6 +154,7 @@ function Payments() {
   }
 
   return (
+    <TeacherLayout> 
     <div className="payments-page">
 
       {/* Page Heading */}
@@ -398,6 +400,7 @@ function Payments() {
       </p>
 
     </div>
+    </TeacherLayout>
   )
 }
 
