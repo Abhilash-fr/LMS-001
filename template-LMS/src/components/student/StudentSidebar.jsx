@@ -7,14 +7,14 @@ function StudentSidebar() {
   const navigate = useNavigate()
 
   const menuItems = [
-    { name: 'Dashboard', path: '/student/dashboard', icon: '🏠' },
-    { name: 'My Classes', path: '/student/classes', icon: '📚' },
-    { name: 'My Timetable', path: '/student/timetable', icon: '🗓️' },
-    { name: 'Attendance', path: '/student/attendance', icon: '✅' },
-    { name: 'Payments', path: '/student/payments', icon: '💳' },
-    { name: 'Learning Materials', path: '/student/materials', icon: '📖' },
-    { name: 'Results & Reports', path: '/student/results', icon: '📊' },
-    { name: 'My Profile', path: '/student/profile', icon: '👤' }
+    { name: 'Dashboard', path: '/student/dashboard' },
+    { name: 'My Classes', path: '/student/classes' },
+    { name: 'My Timetable', path: '/student/timetable' },
+    { name: 'Attendance', path: '/student/attendance' },
+    { name: 'Payments', path: '/student/payments' },
+    { name: 'Learning Materials', path: '/student/materials' },
+    { name: 'Results & Reports', path: '/student/results' },
+    { name: 'My Profile', path: '/student/profile'   }
   ]
 
   return (
@@ -58,7 +58,7 @@ function StudentSidebar() {
           className="student-logout-btn"
           onClick={() => navigate('/login')}
         >
-          🚪 Logout
+          Logout
         </button>
       </div>
     </nav>

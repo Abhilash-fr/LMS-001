@@ -5,14 +5,14 @@ import './TeacherSidebar.css'
 
 function TeacherSidebar() {
   const menuItems = [
-    { name: 'Dashboard', path: '/teacher/dashboard', icon: '📊' },
-    { name: 'My Classes', path: '/teacher/classes', icon: '📚' },
-    { name: 'Students', path: '/teacher/students', icon: '👨‍🎓' },
-    { name: 'Attendance', path: '/teacher/attendance', icon: '📋' },
-    { name: 'Timetable', path: '/teacher/timetable', icon: '📅' },
-    { name: 'Payments', path: '/teacher/payments', icon: '💳' },
-    { name: 'Reports', path: '/teacher/reports', icon: '📈' },
-    { name: 'My Profile', path: '/teacher/profile', icon: '👤' }
+    { name: 'Dashboard', path: '/teacher/dashboard' },
+    { name: 'My Classes', path: '/teacher/classes' },
+    { name: 'Students', path: '/teacher/students' },
+    { name: 'Attendance', path: '/teacher/attendance' },
+    { name: 'Timetable', path: '/teacher/timetable' },
+    { name: 'Payments', path: '/teacher/payments' },
+    { name: 'Reports', path: '/teacher/reports' },
+    { name: 'My Profile', path: '/teacher/profile' }
   ]
 
   return (
@@ -53,7 +53,7 @@ function TeacherSidebar() {
         </div>
 
         <NavLink to="/login" className="teacher-logout-btn">
-          🚪 Logout
+          Logout
         </NavLink>
       </div>
     </nav>
