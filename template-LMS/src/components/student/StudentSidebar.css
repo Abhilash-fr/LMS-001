@@ -172,3 +172,22 @@
   color: #dc3545;
   border-color: #ffd5d5;
 }
+
+.student-sidebar {
+  background: var(--sidebar-bg);
+  border-right: 1px solid var(--border-color);
+  color: var(--text-primary);
+}
+
+.student-nav a {
+  color: var(--text-secondary);
+}
+
+.student-nav a:hover {
+  background: var(--hover-bg);
+}
+
+.student-nav a.active {
+  background: var(--active-bg);
+  color: var(--primary-color);
+}

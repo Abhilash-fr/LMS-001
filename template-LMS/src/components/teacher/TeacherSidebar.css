@@ -105,3 +105,23 @@
   background: #fff1f1;
   color: #dc3545;
 }
+
+
+.teacher-sidebar {
+  background: var(--sidebar-bg);
+  border-right: 1px solid var(--border-color);
+  color: var(--text-primary);
+}
+
+.teacher-nav a {
+  color: var(--text-secondary);
+}
+
+.teacher-nav a:hover {
+  background: var(--hover-bg);
+}
+
+.teacher-nav a.active {
+  background: var(--active-bg);
+  color: var(--primary-color);
+}

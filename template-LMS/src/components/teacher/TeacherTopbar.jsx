@@ -1,4 +1,4 @@
-
+import ThemeToggle from '../common/ThemeToggle'
 import { useLocation } from 'react-router-dom'
 import './TeacherTopbar.css'
 
@@ -42,6 +42,9 @@ function TeacherTopbar({ onMenuClick }) {
           🔔
           <span className="notification-dot"></span>
         </button>
+
+        
+        <ThemeToggle />
 
         <div className="teacher-profile">
           <div className="profile-avatar">T</div>

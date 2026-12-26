@@ -119,3 +119,9 @@
     display: none;
   }
 }
+
+.teacher-topbar {
+  background: var(--topbar-bg);
+  border-bottom: 1px solid var(--border-color);
+  color: var(--text-primary);
+}

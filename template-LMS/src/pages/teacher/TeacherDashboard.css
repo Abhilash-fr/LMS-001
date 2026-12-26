@@ -129,3 +129,11 @@
     grid-template-columns: 1fr;
   }
 }
+
+
+.teacher-card {
+  background: var(--surface-color);
+  color: var(--text-primary);
+  border: 1px solid var(--border-color);
+  box-shadow: 0 2px 8px var(--shadow-color);
+}

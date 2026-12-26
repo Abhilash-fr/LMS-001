@@ -1,10 +1,11 @@
 import { Link } from 'react-router-dom'
-
+import ThemeToggle from '../common/ThemeToggle'
 
 
 function Header() {
   return (
     <header className="header">
+      
       <div className="logo">
         Smart Tuition
       </div>
@@ -16,7 +17,10 @@ function Header() {
         <Link to="/contact">Contact</Link>
       </nav>
 
-      <div className="header-buttons">
+      <div className="customer-header-actions">
+
+        <ThemeToggle />
+        <div className="header-buttons">
         <Link to="/Login" className="login-btn">
           Login
         </Link>
@@ -24,6 +28,10 @@ function Header() {
           Sign Up
         </Link>
       </div>
+      
+
+      </div>
+      
     </header>
   )
 }

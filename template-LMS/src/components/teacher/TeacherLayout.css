@@ -68,3 +68,18 @@
   }
 
 }
+
+.teacher-layout {
+  background: var(--page-bg);
+  color: var(--text-primary);
+}
+
+.teacher-main {
+  background: var(--page-bg);
+  color: var(--text-primary);
+}
+
+.teacher-content {
+  background: var(--page-bg);
+  color: var(--text-primary);
+}

@@ -420,3 +420,22 @@
     font-size: 25px;
   }
 }
+
+.customer-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.teacher-topbar-actions,
+.student-topbar-actions,
+.customer-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.customer-header {
+  background: var(--topbar-bg);
+  color: var(--text-primary);
+  border-bottom: 1px solid var(--border-color);
+}

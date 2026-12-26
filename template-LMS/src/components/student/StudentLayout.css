@@ -66,3 +66,18 @@
   }
 
 }
+
+.student-layout {
+  background: var(--page-bg);
+  color: var(--text-primary);
+}
+
+.student-main {
+  background: var(--page-bg);
+  color: var(--text-primary);
+}
+
+.student-content {
+  background: var(--page-bg);
+  color: var(--text-primary);
+}
