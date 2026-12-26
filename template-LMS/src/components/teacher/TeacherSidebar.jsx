@@ -1,9 +1,9 @@
 
 import { NavLink } from 'react-router-dom'
+import ThemeToggle from '../common/ThemeToggle'
 import './TeacherSidebar.css'
 
 function TeacherSidebar() {
-
   const menuItems = [
     { name: 'Dashboard', path: '/teacher/dashboard', icon: '📊' },
     { name: 'My Classes', path: '/teacher/classes', icon: '📚' },
@@ -11,27 +11,28 @@ function TeacherSidebar() {
     { name: 'Attendance', path: '/teacher/attendance', icon: '📋' },
     { name: 'Timetable', path: '/teacher/timetable', icon: '📅' },
     { name: 'Payments', path: '/teacher/payments', icon: '💳' },
-    { name: 'Reports', path: '/teacher/reports', icon: '📈' }
+    { name: 'Reports', path: '/teacher/reports', icon: '📈' },
+    { name: 'My Profile', path: '/teacher/profile', icon: '👤' }
   ]
 
   return (
-    <aside className="teacher-sidebar">
-
-      <div className="sidebar-logo">
-        <h2>Smart Tuition</h2>
-        <p>Teacher Portal</p>
-        
+    <nav className="teacher-navbar">
+      <div className="teacher-navbar-brand">
+        <div className="teacher-logo-icon">S</div>
+        <div>
+          <h2>Smart Tuition</h2>
+          <span>Teacher Portal</span>
+        </div>
       </div>
 
-      <div className="sidebar-menu">
-        <p className="sidebar-label">MAIN MENU</p>
-
-        {menuItems.map(item => (
+      <div className="teacher-navbar-menu">
+        {menuItems.map((item) => (
           <NavLink
             key={item.path}
             to={item.path}
+            end={item.path === '/teacher/dashboard'}
             className={({ isActive }) =>
-              isActive ? 'sidebar-link active' : 'sidebar-link'
+              isActive ? 'teacher-nav-link active' : 'teacher-nav-link'
             }
           >
             <span>{item.icon}</span>
@@ -40,23 +41,22 @@ function TeacherSidebar() {
         ))}
       </div>
 
-      <div className="sidebar-bottom">
+      <div className="teacher-navbar-account">
+        <ThemeToggle />
 
-        <p className="sidebar-label">ACCOUNT</p>
+        <div className="teacher-navbar-user">
+          <div className="teacher-user-avatar">T</div>
+          <div className="teacher-user-info">
+            <strong>Teacher Name</strong>
+            <span>Teacher Account</span>
+          </div>
+        </div>
 
-        <NavLink to="/teacher/profile" className="sidebar-link">
-          <span>👤</span>
-          <span>My Profile</span>
+        <NavLink to="/login" className="teacher-logout-btn">
+          🚪 Logout
         </NavLink>
-
-        <NavLink to="/login" className="sidebar-link logout-link">
-          <span>🚪</span>
-          <span>Logout</span>
-        </NavLink>
-
       </div>
-
-    </aside>
+    </nav>
   )
 }
 

@@ -1,5 +1,6 @@
 
 import { NavLink, useNavigate } from 'react-router-dom'
+import ThemeToggle from '../common/ThemeToggle'
 import './StudentSidebar.css'
 
 function StudentSidebar() {
@@ -17,9 +18,8 @@ function StudentSidebar() {
   ]
 
   return (
-    <aside className="student-sidebar">
-
-      <div className="student-sidebar-logo">
+    <nav className="student-navbar">
+      <div className="student-navbar-brand">
         <div className="student-logo-icon">S</div>
         <div>
           <h2>Smart Tuition</h2>
@@ -27,28 +27,29 @@ function StudentSidebar() {
         </div>
       </div>
 
-      <div className="student-sidebar-menu">
-        <p className="student-menu-label">MAIN MENU</p>
-
+      <div className="student-navbar-menu">
         {menuItems.map((item) => (
           <NavLink
             key={item.path}
             to={item.path}
+            end={item.path === '/student/dashboard'}
             className={({ isActive }) =>
               isActive ? 'student-nav-link active' : 'student-nav-link'
             }
           >
-            <span className="student-nav-icon">{item.icon}</span>
+            <span>{item.icon}</span>
             <span>{item.name}</span>
           </NavLink>
         ))}
       </div>
 
-      <div className="student-sidebar-bottom">
-        <div className="student-sidebar-user">
+      <div className="student-navbar-account">
+        <ThemeToggle />
+
+        <div className="student-navbar-user">
           <div className="student-user-avatar">ST</div>
-          <div>
-            <h4>Student Name</h4>
+          <div className="student-user-info">
+            <strong>Student Name</strong>
             <span>Student Account</span>
           </div>
         </div>
@@ -60,8 +61,7 @@ function StudentSidebar() {
           🚪 Logout
         </button>
       </div>
-
-    </aside>
+    </nav>
   )
 }
 
