@@ -9,7 +9,6 @@ function TeacherSidebar() {
     { name: 'Dashboard', path: '/teacher/dashboard' },
     { name: 'My Classes', path: '/teacher/classes' },
     { name: 'Students', path: '/teacher/students' },
-    { name: 'Attendance', path: '/teacher/attendance' },
     { name: 'Timetable', path: '/teacher/timetable' },
     { name: 'Payments', path: '/teacher/payments' },
     { name: 'Reports', path: '/teacher/reports' },

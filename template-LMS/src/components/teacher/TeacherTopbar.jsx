@@ -9,7 +9,6 @@ function TeacherTopbar() {
     '/teacher/dashboard': 'Dashboard',
     '/teacher/classes': 'My Classes',
     '/teacher/students': 'Students',
-    '/teacher/attendance': 'Attendance',
     '/teacher/timetable': 'Timetable',
     '/teacher/payments': 'Payments',
     '/teacher/reports': 'Reports',

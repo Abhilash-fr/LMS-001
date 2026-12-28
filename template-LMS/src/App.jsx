@@ -7,7 +7,6 @@ import Signup from './pages/customer/Signup.jsx';
 import TeacherDashboard from './pages/teacher/TeacherDashboard'
 import MyClasses from './pages/teacher/MyClasses'
 import Students from './pages/teacher/Students'
-import Attendance from './pages/teacher/Attendance'
 import Timetable from './pages/teacher/Timetable'
 import Payments from './pages/teacher/Payments'
 import Reports from './pages/teacher/Reports.jsx';
@@ -18,7 +17,6 @@ import StudentLayout from './components/student/StudentLayout'
 import StudentDashboard from './pages/student/StudentDashboard'
 import MyClassesStudent from './pages/student/MyClasses.jsx'
 import StudentTimetable from './pages/student/Timetable.jsx'
-import StudentAttendance from './pages/student/Attendance.jsx'
 import StudentPayments from './pages/student/Payments.jsx'
 import LearningMaterials from './pages/student/LearningMaterials.jsx'
 import Results from './pages/student/Results.jsx';
@@ -39,7 +37,6 @@ function App() {
       <Route path="/teacher/dashboard" element={<TeacherDashboard />} />
       <Route path="/teacher/classes" element={<MyClasses />} />
       <Route path="/teacher/students" element={<Students />} />
-      <Route path="/teacher/attendance" element={<Attendance />} />
       <Route path="/teacher/timetable" element={<Timetable />} /> 
       <Route path="/teacher/payments" element={<Payments />} /> 
       <Route path="/teacher/reports" element={<Reports />} />
@@ -65,12 +62,6 @@ function App() {
       <Route path="/student/timetable" element={
       <StudentLayout>
         <StudentTimetable /> 
-      </StudentLayout>
-      } />
-
-      <Route path="/student/attendance" element={
-      <StudentLayout>
-        <StudentAttendance /> 
       </StudentLayout>
       } />
 

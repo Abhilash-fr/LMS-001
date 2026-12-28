@@ -10,7 +10,6 @@ function StudentSidebar() {
     { name: 'Dashboard', path: '/student/dashboard' },
     { name: 'My Classes', path: '/student/classes' },
     { name: 'My Timetable', path: '/student/timetable' },
-    { name: 'Attendance', path: '/student/attendance' },
     { name: 'Payments', path: '/student/payments' },
     { name: 'Learning Materials', path: '/student/materials' },
     { name: 'Results & Reports', path: '/student/results' },

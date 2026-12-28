@@ -9,7 +9,6 @@ function StudentTopbar() {
     '/student/dashboard': 'Dashboard',
     '/student/classes': 'My Classes',
     '/student/timetable': 'My Timetable',
-    '/student/attendance': 'Attendance',
     '/student/payments': 'Payments',
     '/student/materials': 'Learning Materials',
     '/student/results': 'Results & Reports',
