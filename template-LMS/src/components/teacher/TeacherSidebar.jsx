@@ -1,6 +1,7 @@
 
 import { NavLink } from 'react-router-dom'
 import ThemeToggle from '../common/ThemeToggle'
+import { FilePenLine } from 'lucide-react'
 import './TeacherSidebar.css'
 
 function TeacherSidebar() {
@@ -12,6 +13,7 @@ function TeacherSidebar() {
     { name: 'Timetable', path: '/teacher/timetable' },
     { name: 'Payments', path: '/teacher/payments' },
     { name: 'Reports', path: '/teacher/reports' },
+    { name: 'Marks', path: '/teacher/marks' },
     { name: 'My Profile', path: '/teacher/profile' }
   ]
 
@@ -38,6 +40,7 @@ function TeacherSidebar() {
             <span>{item.icon}</span>
             <span>{item.name}</span>
           </NavLink>
+          
         ))}
       </div>
 

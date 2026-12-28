@@ -2,7 +2,7 @@ import ThemeToggle from '../common/ThemeToggle'
 import { useLocation } from 'react-router-dom'
 import './StudentTopbar.css'
 
-function StudentTopbar({ onMenuClick }) {
+function StudentTopbar() {
   const location = useLocation()
 
   const pageTitles = {

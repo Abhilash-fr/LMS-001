@@ -1,0 +1,173 @@
+.growth-page {
+  padding: 25px;
+  color: var(--text-primary);
+}
+
+.growth-heading {
+  margin-bottom: 25px;
+}
+
+.growth-heading h1 {
+  font-size: 26px;
+  margin: 0 0 8px;
+}
+
+.growth-heading p,
+.growth-section > p {
+  color: var(--text-secondary);
+}
+
+.growth-summary {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+.growth-card,
+.growth-section {
+  background: var(--surface-color);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 22px;
+}
+
+.growth-card span {
+  color: var(--text-secondary);
+  font-size: 14px;
+}
+
+.growth-card h2 {
+  font-size: 28px;
+  margin: 12px 0 5px;
+  color: var(--primary-color);
+}
+
+.growth-card small {
+  color: var(--text-secondary);
+}
+
+.growth-section {
+  margin-bottom: 25px;
+}
+
+.growth-section h2 {
+  font-size: 19px;
+  margin: 0 0 8px;
+}
+
+.growth-chart {
+  margin-top: 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.growth-chart-row {
+  display: grid;
+  grid-template-columns: 160px minmax(80px, 1fr) 65px;
+  align-items: center;
+  gap: 15px;
+}
+
+.growth-chart-label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.growth-chart-label small {
+  color: var(--text-secondary);
+}
+
+.growth-chart-track {
+  height: 12px;
+  background: var(--table-header-bg);
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.growth-chart-fill {
+  height: 100%;
+  background: #2563eb;
+  border-radius: 20px;
+  transition: width 0.5s ease;
+}
+
+.growth-chart-value {
+  text-align: right;
+}
+
+.growth-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  margin-top: 20px;
+}
+
+.growth-table {
+  width: 100%;
+  min-width: 750px;
+  border-collapse: collapse;
+}
+
+.growth-table th,
+.growth-table td {
+  padding: 14px;
+  text-align: left;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.growth-table th {
+  background: var(--table-header-bg);
+}
+
+.growth-feedback {
+  padding: 16px;
+  margin-top: 15px;
+  border: 1px solid var(--border-color);
+  border-radius: 9px;
+  background: var(--page-bg);
+}
+
+.growth-feedback p {
+  color: var(--text-secondary);
+  margin: 8px 0;
+}
+
+.growth-feedback small {
+  color: var(--text-secondary);
+}
+
+.growth-empty {
+  padding: 20px;
+  background: var(--page-bg);
+  border-radius: 8px;
+  color: var(--text-secondary);
+  margin-top: 15px;
+}
+
+@media (max-width: 800px) {
+  .growth-summary {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .growth-page {
+    padding: 12px;
+  }
+
+  .growth-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .growth-chart-row {
+    grid-template-columns: 100px minmax(50px, 1fr) 55px;
+    gap: 8px;
+  }
+
+  .growth-card,
+  .growth-section {
+    padding: 16px;
+  }
+}

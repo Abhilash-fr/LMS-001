@@ -12,6 +12,7 @@ import Timetable from './pages/teacher/Timetable'
 import Payments from './pages/teacher/Payments'
 import Reports from './pages/teacher/Reports.jsx';
 import TeacherProfile from './pages/teacher/TeacherProfile.jsx';
+import StudentMarks from './pages/teacher/StudentMarks'
 
 import StudentLayout from './components/student/StudentLayout'
 import StudentDashboard from './pages/student/StudentDashboard'
@@ -22,6 +23,8 @@ import StudentPayments from './pages/student/Payments.jsx'
 import LearningMaterials from './pages/student/LearningMaterials.jsx'
 import Results from './pages/student/Results.jsx';
 import StudentProfile from './pages/student/StudentProfile.jsx';
+import StudentGrowth from './pages/student/StudentGrowth'
+import TeacherLayout from './components/teacher/TeacherLayout'
 
 import './App.css';
 
@@ -41,6 +44,11 @@ function App() {
       <Route path="/teacher/payments" element={<Payments />} /> 
       <Route path="/teacher/reports" element={<Reports />} />
       <Route path="/teacher/profile" element={<TeacherProfile />} />
+      <Route path="/student/growth" element={
+        <StudentLayout>
+          <StudentGrowth />
+        </StudentLayout>
+      } />
 
       <Route path="/student/dashboard" element={
       <StudentLayout>
@@ -88,6 +96,12 @@ function App() {
       <StudentLayout>
         <StudentProfile /> 
       </StudentLayout>
+      } />
+
+      <Route path="/teacher/marks" element={
+        <TeacherLayout>
+           <StudentMarks />
+         </TeacherLayout>
       } />
 
     </Routes>
